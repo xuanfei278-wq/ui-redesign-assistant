@@ -1,0 +1,10 @@
+.DS_Store
+.tmp/
+exports/
+*.tgz
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+.cursor/mcp.json

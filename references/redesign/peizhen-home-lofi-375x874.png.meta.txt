@@ -1,0 +1,6 @@
+canvas=375x874
+logical=1x
+no-upscale=1
+source=crop-of-long
+long_h=1463
+no-title-squeeze=1

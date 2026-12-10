@@ -1,0 +1,9 @@
+---
+description: （已废弃滑动）请看 ui-redesign-learning.mdc —— 点大图即存，禁止灯箱滑动
+alwaysApply: false
+---
+
+# 已废弃
+
+滑动相关规则已全部删除。现行流程：**查看大图 → 立刻 fetch 保存**。  
+见 `ui-redesign-learning.mdc`。
