@@ -50,3 +50,9 @@ alwaysApply: true
 ## 细节与失败经验
 
 全部写在 `UI_REDESIGN_AGENT.md`（含 fetch 脚本、野 pin、品牌矮 banner、CTA 去重、假密度、段标题挤压等）。改版或学习前先按该文件对应工作流执行。
+
+## 目录拆分、4 位补零与 GitHub 同步（写死）
+- 单专题目录样本 **> 500 篇** 时，**必须自动按每 500 篇拆分子文件夹**（`0001-0500/`、`0501-1000/`、`1001-XXXX/`），防止 GitHub 网页端 1,000 条折叠。
+- 文件编号统一 **4 位补零**（`0001-` 起），并同步更新 `PIN_QUEUE.md` 与 `FILES_INDEX.md` 链接。
+- 报告第一部分必须完整保留 `1. Spacing（间距轴）`、`2. Type Size（字号轴）`、`3. Module Size（模块大小轴）` 三张 `1× @375` 实测表。
+- GitHub 同步 commit 简介统一为：`Update learnings/day-XX reports (<start>-<end> of <total>) with Base64 + ASCII skeletons`。
